@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ece & Askilettaponcuk ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        /* TASARIM AYARLARI */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: #fff0f5; color: #4a4a4a; overflow-x: hidden; }
+        
+        /* GİRİŞ EKRANI (KAPAK) */
+        .hero { 
+            height: 100vh; 
+            /* KAPAK FOTOĞRAFI (İlk gönderdiğin kalpli foto) */
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://i.hizliresim.com/5bw4lbi.jpg'); 
+            background-size: cover; 
+            background-position: center; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            text-align: center; 
+            color: white; 
+        }
+        .hero h1 { font-family: 'Dancing Script', cursive; font-size: 3rem; margin-bottom: 10px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); animation: fadeInDown 2s ease; }
+        .hero p { font-size: 1.5rem; letter-spacing: 1px; animation: fadeInUp 2s ease 0.5s forwards; opacity: 0; font-weight: 500; }
+        
+        /* SAYAÇ KUTUSU */
+        .counter-section { padding: 40px 20px; text-align: center; background: white; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-radius: 20px; margin: -50px 20px 20px 20px; position: relative; z-index: 10; }
+        .timer { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+        .time-box { background: #ff4d6d; color: white; padding: 10px; border-radius: 10px; min-width: 70px; box-shadow: 0 4px 8px rgba(255, 77, 109, 0.3); }
+        .time-box span { display: block; font-size: 1.8rem; font-weight: bold; }
+        .label { font-size: 0.7rem; text-transform: uppercase; }
+        
+        /* GALERİ */
+        .gallery { padding: 40px 20px; text-align: center; }
+        .gallery h2 { font-family: 'Dancing Script', cursive; font-size: 2.5rem; color: #ff4d6d; margin-bottom: 20px; }
+        .photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; padding: 0 10px; }
+        .photo-card { border-radius: 15px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .photo-card img { width: 100%; height: 300px; object-fit: cover; }
+        
+        /* MEKTUP */
+        .letter-section { padding: 50px 20px; background: #fff; text-align: center; max-width: 800px; margin: 30px auto; border-radius: 20px; border: 2px dashed #ff4d6d; }
+        .letter-section p { font-size: 1.1rem; line-height: 1.8; color: #555; }
+        .heart-icon { color: #ff4d6d; font-size: 2rem; animation: heartbeat 1.5s infinite; margin-top: 20px; }
+        
+        /* ANİMASYONLAR */
+        @keyframes heartbeat { 0% { transform: scale(1); } 50% { transform: scale(1.2); } 100% { transform: scale(1); } }
+        @keyframes fadeInDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <h1>Ece & Askilettaponcuk</h1>
+        <p>Asgumlan geçirdiğimiz gün sayısı</p>
+    </header>
+
+    <div class="counter-section">
+        <h3>Birlikte Geçen Aşk Dolu Zaman</h3>
+        <br>
+        <div class="timer" id="timer">
+            <div class="time-box"><span id="days">0</span><div class="label">Gün</div></div>
+            <div class="time-box"><span id="hours">0</span><div class="label">Saat</div></div>
+            <div class="time-box"><span id="minutes">0</span><div class="label">Dakika</div></div>
+            <div class="time-box"><span id="seconds">0</span><div class="label">Saniye</div></div>
+        </div>
+    </div>
+
+    <section class="gallery">
+        <h2>En Güzel Anılarımız</h2>
+        <div class="photo-grid">
+            <div class="photo-card"><img src="https://i.hizliresim.com/5bw4lbi.jpg" alt="Biz"></div>
+            <div class="photo-card"><img src="https://i.hizliresim.com/6ybo8xg.jpg" alt="Biz"></div>
+            <div class="photo-card"><img src="https://i.hizliresim.com/ieeilbi.jpg" alt="Biz"></div>
+            <div class="photo-card"><img src="https://i.hizliresim.com/k4vz2br.jpg" alt="Biz"></div>
+        </div>
+    </section>
+
+    <section class="letter-section">
+        <h2>askima not</h2>
+        <br>
+        <p>
+            Sana olan askimi cidden gosteremiyorum inan bak suan cok gerginim sana karsi degil ama lutfen takma dediklerimi senin de beni sevdigini biliyorum isin icine sictim zaten sivayamayacagim icin is cok baska yerlere geldi boyle olmasini istemiyordum nolur ozur dilerim baska bi sehire gitsen de ayrilmicam sadece cok sinirlendim bana git demene bu kadar kolay ozur dilerim yazmaya utandigim icin bunu yaptim. bi surrdir boyle davramdigim ivin ozur dilerim nolur affet bi de ruyana oyle demek istememistim instadaki muhabbete cok gerildim r yapmamak icin onlari dedim.ozur dioerim agzima sic nolur 
+        </p>
+        <i class="fas fa-heart heart-icon"></i>
+    </section>
+
+    <footer style="text-align: center; padding: 20px; color: #888; font-size: 0.8rem;">
+        <p>❤️ diva tarafından askilettaponcuguna hazırlandı ❤️</p>
+    </footer>
+
+    <script>
+        // TARİH AYARI: 4 EKİM 2025
+        const startDate = new Date(2025, 9, 4, 0, 0, 0).getTime();
+
+        const timer = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = now - startDate;
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = days;
+            document.getElementById("hours").innerText = hours;
+            document.getElementById("minutes").innerText = minutes;
+            document.getElementById("seconds").innerText = seconds;
+        }, 1000);
+    </script>
+</body>
+</html>
